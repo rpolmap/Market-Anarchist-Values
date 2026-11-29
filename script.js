@@ -1,4 +1,4 @@
-function nextQuestion(value) {
+function nextQuestion() {
   location.href = `?q=${index + 1}`;
 }
 function previousQuestion() {
