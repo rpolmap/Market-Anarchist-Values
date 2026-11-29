@@ -1,4 +1,5 @@
 <?php
+  session_start();
   $json = file_get_contents(__DIR__ . '/json/test.json');
   $data = json_decode($json, true);
   $categories = $data['categories'] ?? [];
@@ -29,7 +30,7 @@
     <?php foreach ($category['answers'] as $answer): ?>
       <button class="tbtn"
         data-value="<?php echo $answer['value'] ?? ''; ?>"
-        onclick="nextQuestion(this.dataset.value)"
+        onclick="nextQuestion()"
       >
         <?php echo $answer['text']; ?>
       </button>
